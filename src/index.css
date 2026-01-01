@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --bg-0: #050507;
+  --bg-1: #090a0f;
+  --bg-2: #0f111a;
+  --line: rgba(255, 255, 255, 0.08);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.62);
+  --muted-2: rgba(255, 255, 255, 0.44);
+
+  --accent-g: #31ff8a;
+  --accent-b: #49c7ff;
+  --accent-y: #ffd34a;
+
+  --radius-card: 24px;
+  --radius-pill: 999px;
+
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Helvetica,
+    Arial,
+    "Apple Color Emoji",
+    "Segoe UI Emoji";
+
+  color-scheme: dark;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent-b) 25%, transparent);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 900px at 20% -10%, rgba(73, 199, 255, 0.16), transparent 55%),
+    radial-gradient(900px 700px at 80% 0%, rgba(49, 255, 138, 0.10), transparent 55%),
+    radial-gradient(1000px 700px at 50% 110%, rgba(255, 211, 74, 0.08), transparent 55%),
+    linear-gradient(180deg, var(--bg-0), var(--bg-1));
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Subtle, premium scrollbars (WebKit) */
+*::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+*::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* Hide horizontal scrollbars for carousels */
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* A11y: visible focus without harsh chrome */
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--accent-b) 60%, white 20%);
+  outline-offset: 3px;
+}
